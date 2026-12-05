@@ -4,7 +4,7 @@ Title       : Create and Write File using C++
 Folder      : 06-file-handling
 File        : create_write_file.cpp
 
-Purpose:
+Purpose: 
 To understand how to create a file and write
 data into it using file handling in C++.
 
