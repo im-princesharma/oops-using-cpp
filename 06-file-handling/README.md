@@ -7,7 +7,7 @@
 ![Difficulty](https://img.shields.io/badge/Difficulty-Intermediate-yellow)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-This module demonstrates the concept of **File Handling** in C++, which allows programs to create, read, write, append, and manage data stored in files. It covers file stream classes such as **ofstream**, **ifstream**, and **fstream**, along with different file operations and error checking.
+This module demonstrates the concept of **File Handling** in C++, which allows programs to create, read, write, append, and manage data stored in files. It covers file stream classes such as **ofstream**, **ifstream**, and **fstream**, along with different file operations and error checking. 
 
 ---
 
