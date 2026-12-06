@@ -1,139 +1,264 @@
-# Object Oriented Programming Using C++
+# Object-Oriented Programming Using C++
 
-A collection of Object-Oriented Programming (OOP) concepts implemented in C++ as part of BCA coursework and practical learning.
+A structured collection of C++ programs demonstrating Object-Oriented Programming (OOP) concepts, file handling, exception handling, templates, Standard Template Library (STL), and beginner-level mini projects.
 
-This repository contains topic-wise programs that demonstrate the core principles of Object-Oriented Programming, helping build a strong foundation in software development, code reusability, and problem-solving using C++.
+This repository is part of my BCA coursework and programming journey. It is organized into topic-wise modules to strengthen my understanding of C++, object-oriented design, code reusability, and problem-solving.
+
+---
+
+## Repository Overview
+
+- **Language:** C++
+- **Standard:** C++17
+- **Organization:** Topic-wise modules
+- **Compiler:** GCC / MinGW
+- **Development Environment:** Visual Studio Code
+- **Platform:** Windows
 
 ---
 
 ## Repository Structure
 
 ```text
-oops-using-cpp
+oops-using-cpp/
 │
-├── README.md
+├── 01-classes-and-objects/
+├── 02-constructors-and-destructors/
+├── 03-inheritance/
+├── 04-polymorphism/
+├── 05-encapsulation/
+├── 06-file-handling/
+├── 07-exception-handling/
+├── 08-templates/
+├── 09-stl/
+├── 10-mini-projects/
 │
-├── 01-classes-and-objects
-├── 02-constructors-and-destructors
-├── 03-encapsulation
-├── 04-inheritance
-├── 05-polymorphism
-├── 06-abstraction
-├── 07-file-handling
-├── 08-exception-handling
-└── 09-operator-overloading
+└── README.md
 ```
 
+Each module contains individual C++ programs and its own README.md file describing the included programs and concepts.
+
 ---
 
-## Topics Covered
+## Modules and Topics Covered
 
 ### 01. Classes and Objects
+Introduction to the fundamental building blocks of OOP.
 
-* Class Definition
-* Object Creation
-* Member Functions
-* Access Specifiers
+- Class Definition
+- Object Creation
+- Data Members and Member Functions
+- Access Specifiers
+
+[Explore Module 01](./01-classes-and-objects/)
 
 ### 02. Constructors and Destructors
+Understanding object initialization and destruction.
 
-* Default Constructor
-* Parameterized Constructor
-* Copy Constructor
-* Destructor
+- Default Constructor
+- Parameterized Constructor
+- Copy Constructor
+- Constructor Overloading
+- Destructor
 
-### 03. Encapsulation
+[Explore Module 02](./02-constructors-and-destructors/)
 
-* Data Hiding
-* Private Data Members
-* Getter and Setter Functions
+### 03. Inheritance
+Understanding code reusability through inheritance.
 
-### 04. Inheritance
+- Single Inheritance
+- Multilevel Inheritance
+- Multiple Inheritance
+- Hierarchical Inheritance
 
-* Single Inheritance
-* Multilevel Inheritance
-* Multiple Inheritance
-* Hierarchical Inheritance
+[Explore Module 03](./03-inheritance/)
 
-### 05. Polymorphism
+### 04. Polymorphism
+Understanding how the same interface can exhibit different behaviors.
 
-* Function Overloading
-* Function Overriding
-* Virtual Functions
+- Function Overloading
+- Function Overriding
+- Compile-Time Polymorphism
+- Run-Time Polymorphism
+- Virtual Functions
 
-### 06. Abstraction
+[Explore Module 04](./04-polymorphism/)
 
-* Abstract Classes
-* Pure Virtual Functions
+### 05. Encapsulation
+Understanding data protection and controlled access.
 
-### 07. File Handling
+- Data Hiding
+- Private Data Members
+- Getter and Setter Functions
+- Access Control
 
-* Reading Files
-* Writing Files
-* Updating Files
+[Explore Module 05](./05-encapsulation/)
 
-### 08. Exception Handling
+### 06. File Handling
+Working with files to store and retrieve data.
 
-* try
-* catch
-* throw
+- File Creation and Writing
+- File Reading
+- File Appending
+- Reading and Writing Using `fstream`
+- File Operations with Error Checking
 
-### 09. Operator Overloading
+[Explore Module 06](./06-file-handling/)
 
-* Unary Operators
-* Binary Operators
+### 07. Exception Handling
+Handling runtime errors and exceptional situations.
+
+- `try` and `catch`
+- Multiple Catch Blocks
+- Catch-All Handler
+- `throw` Keyword
+- User-Defined Exceptions
+
+[Explore Module 07](./07-exception-handling/)
+
+### 08. Templates
+Writing reusable and generic code.
+
+- Function Templates
+- Function Templates with Multiple Parameters
+- Class Templates
+- Class Templates with Multiple Parameters
+- Template Specialization
+
+[Explore Module 08](./08-templates/)
+
+### 09. Standard Template Library (STL)
+Exploring commonly used STL containers and algorithms.
+
+- Vector
+- List
+- Stack
+- Queue
+- Map
+- Sorting
+- Binary Search
+
+[Explore Module 09](./09-stl/)
+
+### 10. C++ Mini Projects
+Applying C++ concepts through beginner-level practical projects.
+
+- Student Management System
+- Bank Management System
+- Library Management System
+- Contact Management System
+- Simple Billing System
+
+[Explore Module 10](./10-mini-projects/)
 
 ---
 
-## Core OOP Concepts
+## Core OOP Principles
 
-### Encapsulation
+The repository covers the four fundamental principles of Object-Oriented Programming.
 
-Combining data and methods into a single unit while restricting direct access to internal details.
-
-### Inheritance
-
-Acquiring properties and behaviors of an existing class into a new class.
-
-### Polymorphism
-
-Allowing a single interface to perform multiple tasks through overloading and overriding.
-
-### Abstraction
-
-Showing only essential information while hiding implementation details.
+| Principle | Description |
+|---|---|
+| Encapsulation | Bundling data and methods together while controlling access to internal data. |
+| Inheritance | Creating new classes using the properties and behaviors of existing classes. |
+| Polymorphism | Allowing a common interface to represent different behaviors. |
+| Abstraction | Hiding implementation details and exposing essential functionality. |
 
 ---
 
-## Skills Demonstrated
+## Technologies and Tools
 
-* Object-Oriented Programming
-* Class Design
-* Code Reusability
-* Problem Solving
-* File Management
-* Exception Handling
-* Software Design Principles
-
----
-
-## Language
-
-**C++**
+- **Programming Language:** C++
+- **C++ Standard:** C++17
+- **Compiler:** GCC / MinGW
+- **Code Editor:** Visual Studio Code
+- **Version Control:** Git
+- **Repository Hosting:** GitHub
 
 ---
 
-## Development Environment
+## How to Run the Programs
 
-* Visual Studio Code
-* GCC / MinGW Compiler
-* Windows
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/im-princesharma/oops-using-cpp.git
+```
+
+### 2. Navigate to the Repository
+
+```bash
+cd oops-using-cpp
+```
+
+### 3. Navigate to a Module
+
+For example:
+
+```bash
+cd 01-classes-and-objects
+```
+
+### 4. Compile a C++ Program
+
+```bash
+g++ -std=c++17 program.cpp -o program
+```
+
+Replace `program.cpp` with the name of the source file you want to compile.
+
+### 5. Execute the Program
+
+On Windows PowerShell:
+
+```powershell
+.\program.exe
+```
+
+**Note:** Some programs involving file handling create or modify files during execution. Run them from the appropriate module directory so that generated files are stored in the expected location.
 
 ---
 
-## Purpose
+## Learning Outcomes
 
-This repository serves as a practical collection of Object-Oriented Programming concepts implemented using C++. The programs are organized topic-wise for learning, revision, academic reference, and interview preparation.
+Through this repository, I am developing practical knowledge of:
+
+- C++ programming fundamentals
+- Object-Oriented Programming principles
+- Class design and object management
+- Code reusability and abstraction
+- File handling and exception handling
+- Generic programming using templates
+- STL containers and algorithms
+- Basic application development
+- Problem-solving and logical thinking
+- Git and GitHub version control
 
 ---
-⭐ If you find this repository useful, consider giving it a star.
+
+## Repository Purpose
+
+This repository serves as a structured learning record of my C++ programming journey. It is intended for:
+
+- Academic coursework and practical exercises
+- Understanding and revising C++ concepts
+- Practicing object-oriented programming
+- Building a foundation for Data Structures and Algorithms
+- Demonstrating programming progress through GitHub
+
+The programs are organized progressively, from fundamental OOP concepts to practical applications.
+
+---
+
+## Future Learning Goals
+
+- Data Structures and Algorithms (DSA)
+- Advanced C++ concepts
+- Problem-solving practice
+- More practical C++ projects
+
+---
+
+⭐ If you find this repository helpful, consider giving it a star!
+
+**Happy Coding!**
